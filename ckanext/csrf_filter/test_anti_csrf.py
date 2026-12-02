@@ -67,6 +67,18 @@ html_cases = [
      "expected": '''<a id="unit-test" hx-post="/some/path?{}={}" name="foo">
              Click here</a>'''
      },
+    # HTMX form
+    {"input": '''<form hx-post="/some/path">
+             Form contents here</form>''',
+     "expected": '''<form hx-post="/some/path"><input type="hidden" name="{}" value="{}"/>
+             Form contents here</form>'''
+     },
+    # HTMX form with other attributes
+    {"input": '''<form id="unit-test" hx-post="/some/path" enc="encoding">
+             Form contents here</form>''',
+     "expected": '''<form id="unit-test" hx-post="/some/path" enc="encoding"><input type="hidden" name="{}" value="{}"/>
+             Form contents here</form>'''
+     },
 ]
 
 
