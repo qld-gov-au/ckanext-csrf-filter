@@ -31,7 +31,7 @@ Once we have injected a token immediately after the opening tag,
 it won't match any more, which avoids redundant injection.
 """
 POST_FORM = re.compile(
-    r'(<form [^>]*method=["\']post["\'][^>]*>)(\s[^<]*<)',
+    r'(<form [^>]*(?:method=["\']post["\']|hx-post=["\'])[^>]*>)(\s[^<]*<)',
     re.IGNORECASE | re.MULTILINE)
 
 """The format of the token HTML field.
