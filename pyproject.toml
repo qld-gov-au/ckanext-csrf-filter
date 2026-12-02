@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ckanext-csrf-filter"
-version = "2.0.3"
+version = "2.0.4"
 description = "Use cryptographically strong tokens to protect against Cross-Site Request Forgery"
 classifiers = [ "Development Status :: 5 - Production/Stable",
     "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
